@@ -1,21 +1,20 @@
-<h1 align="center">Hello all, Paarshva Chitaliya here!</h1>
-<h3 align="center">A passionate AIML and Flutter Developer from India.</h3>
+<h1 align="center">Hi, I'm Paarshva Chitaliya!</h1>
+<h3 align="center">Data Scientist working on fraud detection and document forensics, with a background in AI/ML research and app development.</h3>
 
-- **Final Year Computer Engineering student at D. J. Sanghvi College of Engineering.**
-- **Machine Learning Intern** at **Centre for Railway Information Systems (CRIS)** at **Ministry of Railways.**
-- Ex **Data Engineering Intern** at **Bajaj Finserv Health.**
-- Ex **Flutter Intern** at **Binary Dots.**
-- Winner of Bajaj Finserv HackRx 4.0 '23.
-- Winner of Smart India Hackathon '23.
-- Winner of Special prize at TSEC Codeissance '23.
+- **Data Scientist** at **Bajaj Finserv Health**, building production fraud-detection systems (document forgery and AI-generated document detection, anomaly detection, claims fraud models).
+- B.Tech in Computer Engineering (Honors in Intelligent Computing) from **D. J. Sanghvi College of Engineering**, Mumbai University, GPA 9.155/10.
+- Ex **Machine Learning Intern** at **Centre for Railway Information Systems (CRIS), Ministry of Railways**.
+- Ex **Data Science Intern** at **Bajaj Finserv Health**.
+- Ex **Flutter Intern** at **Binary Dots**.
+- First author of **Time Quantum Optimization in Round Robin Algorithm**, presented at NMITCON '23 (IEEE Xplore, SCOPUS-indexed).
+- Winner of Bajaj Finserv HackRx 4.0 '23 and Smart India Hackathon '23. Special prize at TSEC Codeissance '23. Top 20 at TIAA T3 Hack.
 - Winner in Software Domain of DJS Tech Expo 2024.
-- Presented a research paper titled **Time Quantum Optimization in Round Robin Algorithm** at NMITCON '23, an IEEE conference. It was published to the IEEE Xplore library and indexed in SCOPUS.
 - Top 80 Unstoppable E-School Leaders 2024 (Unstop).
-- Ex **Machine Learning Head** and Ex **Publicity Head** at **Synapse.**
-- Currently working on **DSA, Machine Learning in Python and App Development in Flutter.**
-- On the lookout to collaborate on **Machine Learning Projects and Flutter.**
-- Reach out to me at **paarshva111@gmail.com.**
-- Other interests include football, movies, books and indie music.
+- Awarded the Sharp Shark award at Bajaj Finserv Health (Q4 2025).
+- Ex **Machine Learning Head** and Ex **Publicity Head** at **Synapse**, DJSCE's AIML committee.
+- Reach me at **paarshva111@gmail.com** or on [LinkedIn](https://linkedin.com/in/paarshva-chitaliya).
+- [Google Scholar](https://scholar.google.com/citations?user=FZ54e4IAAAAJ&hl=en)
+- Outside work: football, movies, books and indie music.
 
 ## Profile Views
 
@@ -125,6 +124,3 @@ The snake is eating up my contributions🐍.
     alt="example" />
 </p>
 <br>
-
-<p align="left"> <a href="https://twitter.com/" target="blank"><img
-      src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge&theme=nightowl" alt="" /></a> </p>
