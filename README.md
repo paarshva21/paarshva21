@@ -2,7 +2,7 @@
 <h3 align="center">Data Scientist working on fraud detection and document forensics, with a background in AI/ML research and app development.</h3>
 
 - **Data Scientist** at **Bajaj Finserv Health**, building production fraud-detection systems (document forgery and AI-generated document detection, anomaly detection, claims fraud models).
-- B.Tech in Computer Engineering (Honors in Intelligent Computing) from **D. J. Sanghvi College of Engineering**, Mumbai University, GPA 9.155/10.
+- B.Tech in Computer Engineering (Honors in Intelligent Computing) from **D. J. Sanghvi College of Engineering**, Mumbai University.
 - Ex **Machine Learning Intern** at **Centre for Railway Information Systems (CRIS), Ministry of Railways**.
 - Ex **Data Science Intern** at **Bajaj Finserv Health**.
 - Ex **Flutter Intern** at **Binary Dots**.
